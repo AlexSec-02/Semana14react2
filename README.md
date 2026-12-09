@@ -7,8 +7,8 @@
 - ng serve -o
 - ng generate service services/producto
 - ng generate component productos
- 
-
+---------------------------------------
+---------------------------------------
 - npm create vite@latest catalogo-ecommerce -- --template react
 - cd catalogo-ecommerce
 - npm install
